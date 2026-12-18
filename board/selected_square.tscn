@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://b1onb0sjwugsn"]
+
+[ext_resource type="Script" uid="uid://b2entsj8rdbe6" path="res://board/selected_square.gd" id="1_72804"]
+[ext_resource type="Texture2D" uid="uid://boqmcgunvuv3x" path="res://piece/sprites/SelectedSquare.png" id="1_t7pw2"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_72804"]
+size = Vector2(35.5, 35.5)
+
+[node name="SelectedSquare" type="Node2D" unique_id=1038072392]
+script = ExtResource("1_72804")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=879569119]
+modulate = Color(0.40392157, 1, 1, 0.35686275)
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("1_t7pw2")
+centered = false
+
+[node name="Area2D" type="Area2D" parent="." unique_id=768634400]
+position = Vector2(18, 18)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1781761614]
+shape = SubResource("RectangleShape2D_72804")
+
+[connection signal="input_event" from="Area2D" to="." method="mouse_clicked_event"]
+[connection signal="mouse_entered" from="Area2D" to="." method="mouse_hover" binds= [true]]
+[connection signal="mouse_exited" from="Area2D" to="." method="mouse_hover" binds= [false]]

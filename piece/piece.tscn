@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://dv3e1y5a0qiaa"]
+
+[ext_resource type="Script" uid="uid://dvx4so5g08ls4" path="res://piece/piece.gd" id="1_2eswf"]
+[ext_resource type="Texture2D" uid="uid://du2tmnfin06cp" path="res://piece/sprites/rhosgfx/bK.svg" id="3_2eswf"]
+
+[node name="Piece" type="Node2D" unique_id=1680715665]
+script = ExtResource("1_2eswf")
+color = "white"
+type = "K"
+
+[node name="PieceSprite" type="Sprite2D" parent="." unique_id=2086543741]
+position = Vector2(18, 17.999998)
+scale = Vector2(0.26666665, 0.26666665)
+texture = ExtResource("3_2eswf")

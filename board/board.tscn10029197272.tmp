@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://c3tac5wqwhwk0"]
+
+[ext_resource type="Texture2D" uid="uid://cx2b5paxqftv4" path="res://board/sprites/wood4.jpg" id="1_5c38k"]
+[ext_resource type="Script" uid="uid://cns2iih34b4b0" path="res://board/board.gd" id="1_k4dee"]
+[ext_resource type="Script" uid="uid://c4cbmrfvgryxw" path="res://board/piece_movements.gd" id="3_vj8kq"]
+
+[node name="Board" type="Node2D" unique_id=800154974]
+script = ExtResource("1_k4dee")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=105054096]
+scale = Vector2(0.28125, 0.28125)
+texture = ExtResource("1_5c38k")
+centered = false
+
+[node name="PieceMovements" type="Node2D" parent="." unique_id=1750620676]
+script = ExtResource("3_vj8kq")
